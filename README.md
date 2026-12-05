@@ -410,6 +410,12 @@ Open to AI/ML Engineer and Full-Stack Developer roles, research collaborations, 
 
 <sub>© 2026 Ritika Kalia · Built with ♥ </sub>
 
+<br><br>
+
+<a href="https://github.com/RitikaKalia9">
+  <img src="https://hits.sh/github.com/RitikaKalia9.svg?style=for-the-badge&label=Views&color=d4a24c&labelColor=1a1033" alt="Profile Views"/>
+</a>
+
 </div>
 
 </div>
