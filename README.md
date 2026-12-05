@@ -8,15 +8,7 @@
 
 <img src="./assests/real14.svg" alt="Ritika Kalia" width="100%" />
 
-<!-- <p align="center">
-  <em>✦✦ This is my universe ✦✦</em>
-</p>  -->
-
 <br/>
-
-<!-- <p align="center">
-  <img src="./assests/tagline-gold.svg" alt="" />
-</p>  -->
 
 <br/>
 
@@ -61,50 +53,6 @@
 
 B.E. CSE @ CCET, Chandigarh. I build systems that solve real problems~
 
-<!-- <div align="center">
-
-<img height="40" src="https://img.shields.io/badge/9.45-CGPA%20%C2%B7%20B.E.%20CSE-d4a24c?style=for-the-badge&labelColor=1a1033" />
-<img height="40" src="https://img.shields.io/badge/31-GitHub%20Repos-d4a24c?style=for-the-badge&labelColor=1a1033" />
-<img height="40" src="https://img.shields.io/badge/2-Publications-d4a24c?style=for-the-badge&labelColor=1a1033" />
-<img height="40" src="https://img.shields.io/badge/196-Contributions%20%C2%B7%202025-d4a24c?style=for-the-badge&labelColor=1a1033" />
-
-</div> -->
-
-<!-- <table>
-<tr>
-<td width="50%" valign="top">
-
-**🧪 Research Interests**
-
-Multilingual NLP, retrieval-augmented generation, video understanding, privacy analytics in XR, and long-term memory for conversational agents.
-
-</td>
-<td width="50%" valign="top">
-
-**🧭 Currently**
-
-Fine-tuning LLMs for Indic legal Q&A, and building RAG pipelines with cross-model refinement. Looking for AI/ML and full-stack roles where I can ship fast and learn faster.
-
-</td>
-</tr>
-</table> -->
-
-
-<!-- <div align="center">
-<pre>
-ritika@universe:~$ whoami
-AI/ML engineer · full-stack dev · researcher · ACM-W chairperson
-
-ritika@universe:~$ cat focus.txt
-Indic LLMs · RAG · VideoMAE · XR privacy · Django/Flask
-
-ritika@universe:~$ cat mantra.txt
-Build things that work. Then make them beautiful.
-
-ritika@universe:~$ _
-</pre>
-</div> -->
-
 <img width="100%" src="./assests/wave-band.svg" alt=""/>
 
 <table>
@@ -127,7 +75,7 @@ IEEE ICIR 2026 (92% accuracy, 0.976 ROC-AUC) and CMRAI 2026 (accepted)
 
 <h3>Built from scratch</h3>
 
-Backpropagation, Optimizers, autoencoders, and weight init in PyTorch, explained with Grad-CAM, Full Stack E-Commerce Website, Graph Visualizer, Scheduling Algorithms
+Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders, and weight init in PyTorch, explained with Grad-CAM, Full Stack E-Commerce Website, Graph Visualizer, Scheduling Algorithms
 
 </td>
 </tr>
@@ -159,12 +107,21 @@ Backpropagation, Optimizers, autoencoders, and weight init in PyTorch, explained
 </td>
 </tr>
 <tr>
+<td><b>Agents &amp; RAG</b></td>
+<td>
+<img src="https://img.shields.io/badge/CrewAI-1a1033?style=for-the-badge" alt="CrewAI"/>
+<img src="https://img.shields.io/badge/ChromaDB-1a1033?style=for-the-badge" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/Groq-1a1033?style=for-the-badge" alt="Groq"/>
+<img src="https://img.shields.io/badge/LiteLLM-1a1033?style=for-the-badge" alt="LiteLLM"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-1a1033?style=for-the-badge&logo=huggingface&logoColor=d4a24c" alt="Hugging Face"/>
+</td>
+</tr>
+<tr>
 <td><b>Libraries &amp; Tools</b></td>
 <td>
 <img src="https://img.shields.io/badge/NumPy-1a1033?style=for-the-badge&logo=numpy&logoColor=d4a24c" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Pandas-1a1033?style=for-the-badge&logo=pandas&logoColor=d4a24c" alt="Pandas"/>
 <img src="https://img.shields.io/badge/Matplotlib-1a1033?style=for-the-badge" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-1a1033?style=for-the-badge&logo=huggingface&logoColor=d4a24c" alt="Hugging Face"/>
 <img src="https://img.shields.io/badge/Git-1a1033?style=for-the-badge&logo=git&logoColor=d4a24c" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-1a1033?style=for-the-badge&logo=github&logoColor=d4a24c" alt="GitHub"/>
 <img src="https://img.shields.io/badge/Streamlit-1a1033?style=for-the-badge&logo=streamlit&logoColor=d4a24c" alt="Streamlit"/>
@@ -217,6 +174,8 @@ Backpropagation, Optimizers, autoencoders, and weight init in PyTorch, explained
 | Project | Stack | Live Demo |
 |---|---|---|
 | **Portfolio: My Universe** | HTML · CSS · JavaScript · Three.js | [ritikakalia9.github.io](https://ritikakalia9.github.io/) |
+| **AI Legal Assistant (Multi-Agent RAG)** | CrewAI · ChromaDB · Groq · Streamlit | [ai-legal-assistant.streamlit.app](https://ai-legal-assistantmulti-agent-rag-system-c5doqrxryprtuujlq5fyz.streamlit.app/) |
+| **CrewAI Agents Playground** | CrewAI · Groq · Streamlit · Colab | [crewai-agents-projects.streamlit.app](https://crewaiagentsprojects-wlyszvj8yejs4jzng9qgsg.streamlit.app/) |
 | **Graph Algorithm Visualizer** | JavaScript · ES6 Modules | [graph-visualizer-mauve.vercel.app](https://graph-visualizer-mauve.vercel.app/) |
 | **CPU Scheduling Simulator** | Python · Streamlit | [cpu-scheduler-ritika.streamlit.app](https://cpu-scheduler-ritika.streamlit.app/) |
 | **StellerCart (E-Commerce)** | Django · Bootstrap | [steller-cart.vercel.app](https://steller-cart.vercel.app/) |
@@ -227,6 +186,40 @@ Backpropagation, Optimizers, autoencoders, and weight init in PyTorch, explained
 
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+**AI Legal Assistant: Multi-Agent RAG**
+
+Describe a legal problem in plain English and four CrewAI agents classify it, retrieve the top IPC sections from a Chroma vector DB (575 sections, HuggingFace embeddings), search Indian Kanoon for precedents, and draft a formal complaint or notice.
+
+`Python` `CrewAI` `ChromaDB` `Groq` `Streamlit`
+
+<a href="https://ai-legal-assistantmulti-agent-rag-system-c5doqrxryprtuujlq5fyz.streamlit.app/">
+  <img src="./assests/btn-demo.svg" alt="Live Demo" height="44"/>
+</a>
+<a href="https://github.com/RitikaKalia9/AI-Legal-Assistant_Multi-Agent-RAG-System">
+  <img src="./assests/btn-repo.svg" alt="GitHub Repository" height="44"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+**CrewAI Agents Playground**
+
+Three hands-on multi-agent projects (article writing, customer support with a local FAQ and QA review, personalized outreach with tools and a human approval gate) plus a game-style web UI with an animated quest map and live event feed.
+
+`Python` `CrewAI` `Groq` `Streamlit` `Colab`
+
+<a href="https://crewaiagentsprojects-wlyszvj8yejs4jzng9qgsg.streamlit.app/">
+  <img src="./assests/btn-demo.svg" alt="Live Demo" height="44"/>
+</a>
+<a href="https://github.com/RitikaKalia9/crew_ai_agents_projects">
+  <img src="./assests/btn-repo.svg" alt="GitHub Repository" height="44"/>
+</a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
