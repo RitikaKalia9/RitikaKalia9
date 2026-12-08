@@ -51,7 +51,7 @@
 ╚═╝  ╚═╝╚═╝   ╚═╝   ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝    ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝╚═╝  ╚═╝
 </pre>
 
-B.E. CSE @ CCET, Chandigarh. I build systems that solve real problems. Feel Free to Explore my Projects~
+B.E. CSE @ CCET, Chandigarh. I build systems that solve real problems ~
 
 <img width="100%" src="./assests/wave-band.svg" alt=""/>
 
