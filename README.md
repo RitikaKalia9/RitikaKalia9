@@ -293,7 +293,7 @@ Interactive explorer comparing L1/L2 regularization, dropout, batch normalizatio
 
 **Perceptron: Mini Project**
 
-From-scratch implementation of the single-layer perceptron learning algorithm, trained on AND, OR, NAND, and NOR gates.
+From-scratch implementation of the single-layer perceptron learning algorithm, trained on AND, OR, NAND, and NOR gates (binary inputs).
 
 `Python` `From scratch` `Streamlit`
 
