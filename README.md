@@ -181,6 +181,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 | **StellerCart (E-Commerce)** | Django · Bootstrap | [steller-cart.vercel.app](https://steller-cart.vercel.app/) |
 | **Regularization Explorer** | PyTorch · Streamlit | [regularization-explorer.streamlit.app](https://regularization-explorer-mwxbxonjxpn55wgmjvfixf.streamlit.app/) |
 | **Perceptron Mini Project** | Python · Streamlit | [rys78ut2ej2rjnb4m6mem4.streamlit.app](https://rys78ut2ej2rjnb4m6mem4.streamlit.app/) |
+| **Threadline (Discussion Platform)** | Django · PostgreSQL · JavaScript · Groq | [threadline-ynzl.onrender.com](https://threadline-ynzl.onrender.com) |
 
 </div>
 
@@ -306,6 +307,20 @@ From-scratch implementation of the single-layer perceptron learning algorithm, t
 
 </td>
 <td width="50%" valign="top">
+
+**Threadline: Discussion Platform**
+
+Full-stack discussion board with nested replies, live updates via Server-Sent Events, AI-assisted moderation using Groq, rate limiting, and a moderator dashboard. The first load can take about a minute because it runs on free hosting.
+
+`Python` `Django` `PostgreSQL` `JavaScript` `Groq`
+
+<a href="https://threadline-ynzl.onrender.com">
+  <img src="./assests/btn-demo.svg" alt="Live Demo" height="44"/>
+</a>
+<a href="https://github.com/RitikaKalia9/Threadline">
+  <img src="./assests/btn-repo.svg" alt="GitHub Repository" height="44"/>
+</a>
+
 </td>
 </tr>
 </table>
