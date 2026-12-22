@@ -182,7 +182,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 | **Regularization Explorer** | PyTorch · Streamlit | [regularization-explorer.streamlit.app](https://regularization-explorer-mwxbxonjxpn55wgmjvfixf.streamlit.app/) |
 | **Perceptron Mini Project** | Python · Streamlit | [rys78ut2ej2rjnb4m6mem4.streamlit.app](https://rys78ut2ej2rjnb4m6mem4.streamlit.app/) |
 | **Threadline (Discussion Platform)** | Django · PostgreSQL · JavaScript · Groq | [threadline-ynzl.onrender.com](https://threadline-ynzl.onrender.com) |
-
+| **Multi-Agent AI Research Assistant** | CrewAI · FastAPI · Groq · JavaScript | [multi-agent-ai-research-assistant](https://multi-agent-ai-research-assistant-1-7tbb.onrender.com) |
 </div>
 
 
@@ -323,6 +323,26 @@ Full-stack discussion board with nested replies, live updates via Server-Sent Ev
 
 </td>
 </tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+**Multi-Agent AI Research Assistant**
+
+Enter a research topic and four CrewAI agents find papers on arXiv and the web, compare them, check claims against the abstracts, and write a cited Markdown report. Uses hybrid ranking (TF-IDF + embeddings) and K-Means clustering to group papers into themes. The first load may take a minute on free hosting.
+
+`Python` `CrewAI` `FastAPI` `Groq` `Tavily` `JavaScript`
+
+<a href="https://multi-agent-ai-research-assistant-1-7tbb.onrender.com">
+  <img src="./assests/btn-demo.svg" alt="Live Demo" height="44"/>
+</a>
+<a href="https://github.com/RitikaKalia9/Multi-Agent-AI-Research-Assistant">
+  <img src="./assests/btn-repo.svg" alt="GitHub Repository" height="44"/>
+</a>
+
+</td>
+</tr>
+
 </table>
 
 <img width="100%" src="./assests/divider.svg" alt=""/>
