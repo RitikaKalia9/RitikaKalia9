@@ -153,14 +153,14 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 </tr>
 </table>
 
-<img width="100%" src="./assests/divider.svg" alt=""/>
+<!-- <img width="100%" src="./assests/divider.svg" alt=""/>
 <img width="100%" src="./assests/bar-theme.svg" alt=""/>
 
 <p align="center"><img src="./assests/heading-workflow.svg" alt="Workflow"/></p>
 
 <p align="center"><em>From the dataset to a published result, then one experiment end to end.</em></p>
 
-<p align="center"><img src="./assests/workflow.svg" alt="Workflow from data to published result" width="100%"/></p>
+<p align="center"><img src="./assests/workflow.svg" alt="Workflow from data to published result" width="100%"/></p> -->
 
 <img width="100%" src="./assests/divider.svg" alt=""/>
 <img width="100%" src="./assests/bar-theme.svg" alt=""/>
