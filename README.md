@@ -18,11 +18,11 @@
 
 <br/><br/>
 
-<a href="https://github.com/RitikaKalia9">
+<!-- <a href="https://github.com/RitikaKalia9">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=D4A24C&center=true&vCenter=true&width=780&height=45&lines=whoami;cat+focus.txt;echo+%22Building+intelligent+solutions%22;git+push+origin+future" alt="typing" />
 </a>
 
-<br/><br/>
+<br/><br/> -->
 
 <img height="40" src="https://img.shields.io/badge/Open%20to-AI%2FML%20%26%20Full--Stack%20roles-d4a24c?style=for-the-badge&labelColor=1a1033" />
 <img height="40" src="https://img.shields.io/badge/Based%20in-Chandigarh%2C%20India-d4a24c?style=for-the-badge&labelColor=1a1033" />
