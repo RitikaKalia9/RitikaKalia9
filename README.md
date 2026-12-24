@@ -85,7 +85,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 
 <p align="center"><img src="./assests/heading-coreskills.svg" alt="Core Skills"/></p>
 
-<!-- <table>
+<table>
 <tr><th align="left">Area</th><th align="left">Tools</th></tr>
 <tr>
 <td><b>Programming</b></td>
@@ -151,7 +151,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 <img src="https://img.shields.io/badge/DBMS-1a1033?style=for-the-badge" alt="DBMS"/>
 </td>
 </tr>
-</table> -->
+</table> 
 
 <!-- <img width="100%" src="./assests/divider.svg" alt=""/>
 <img width="100%" src="./assests/bar-theme.svg" alt=""/>
@@ -169,7 +169,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 
 <p align="center"><em>⚡ Live demos, one click away</em></p>
 
-<div align="center">
+<!-- <div align="center">
 
 | Project | Stack | Live Demo |
 |---|---|---|
@@ -183,7 +183,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 | **Perceptron Mini Project** | Python · Streamlit | [rys78ut2ej2rjnb4m6mem4.streamlit.app](https://rys78ut2ej2rjnb4m6mem4.streamlit.app/) |
 | **Threadline (Discussion Platform)** | Django · PostgreSQL · JavaScript · Groq | [threadline-ynzl.onrender.com](https://threadline-ynzl.onrender.com) |
 | **Multi-Agent AI Research Assistant** | CrewAI · FastAPI · Groq · JavaScript | [multi-agent-ai-research-assistant](https://multi-agent-ai-research-assistant-1-7tbb.onrender.com) |
-</div>
+</div> -->
 
 
 <table>
