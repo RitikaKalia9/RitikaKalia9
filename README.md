@@ -85,7 +85,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 
 <p align="center"><img src="./assests/heading-coreskills.svg" alt="Core Skills"/></p>
 
-<table>
+<!-- <table>
 <tr><th align="left">Area</th><th align="left">Tools</th></tr>
 <tr>
 <td><b>Programming</b></td>
@@ -151,7 +151,7 @@ Multi-agent AI systems (CrewAI, RAG), Backpropagation, Optimizers, autoencoders,
 <img src="https://img.shields.io/badge/DBMS-1a1033?style=for-the-badge" alt="DBMS"/>
 </td>
 </tr>
-</table>
+</table> -->
 
 <!-- <img width="100%" src="./assests/divider.svg" alt=""/>
 <img width="100%" src="./assests/bar-theme.svg" alt=""/>
