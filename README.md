@@ -439,10 +439,6 @@ Open to AI/ML Engineer and Full-Stack Developer roles, research collaborations, 
 
 <br><br>
 
-<img src="./assests/wave-footer.svg" width="100%" alt="Footer Wave" />
-
-<br><br>
-
 <sub>© 2026 Ritika Kalia · Built with ♥ </sub>
 
 <br><br>
@@ -454,4 +450,7 @@ Open to AI/ML Engineer and Full-Stack Developer roles, research collaborations, 
 </div>
 
 </div>
+<br><br>
+
+<img src="./assests/wave-footer.svg" width="100%" alt="Footer Wave" />
 <img width="100%" src="./assests/divider.svg" alt=""/>
